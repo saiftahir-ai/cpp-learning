@@ -2,6 +2,10 @@
 #include <string>
 using namespace std;
 
+// =====================================
+// 1. Function Declarations
+// =====================================
+
 void greet(string name);
 
 void showCompany(string companyName);
@@ -16,7 +20,7 @@ void displayDetails(string name, int age, float marks, char grade);
 // 2. Main Function
 // =====================================
 
-int main(){
+int main() {
 
     cout << "===== C++ FUNCTION PARAMETERS & ARGUMENTS =====" << endl;
 
@@ -48,4 +52,50 @@ int main(){
     cout << "\nAll functions executed successfully!" << endl;
 
     return 0;
+}
+
+// =====================================
+// 3. Function Definitions
+// =====================================
+
+// Function with One Parameter
+void greet(string name) {
+
+    cout << "Hello, " << name << "!" << endl;
+
+}
+
+// Function with String Parameter
+void showCompany(string companyName) {
+
+    cout << "Company: " << companyName << endl;
+
+}
+
+// Function with Multiple Parameters
+void studentInfo(string name, int age) {
+
+    cout << "Name: " << name << endl;
+    cout << "Age: " << age << endl;
+
+}
+
+// Function with Integer Parameters
+void calculateTotal(int num1, int num2) {
+
+    cout << "First Number: " << num1 << endl;
+    cout << "Second Number: " << num2 << endl;
+
+    cout << "Total: " << num1 + num2 << endl;
+
+}
+
+// Function with Different Data Types
+void displayDetails(string name, int age, float marks, char grade) {
+
+    cout << "Name: " << name << endl;
+    cout << "Age: " << age << endl;
+    cout << "Marks: " << marks << endl;
+    cout << "Grade: " << grade << endl;
+
 }
